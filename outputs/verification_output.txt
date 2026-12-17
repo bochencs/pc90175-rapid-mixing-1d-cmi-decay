@@ -1,0 +1,17 @@
+Lean 4.35.0 passed for commonMass, stage, swapBound, exchangeMeasure, eventBound, binaryEntropy, telescope, uniformBound
+Moving boundaries passed for 16 core configurations and 2097152 paths
+Posterior and isolation inequalities passed
+Replica exchange passed for 167320 ordered pairs (4096 with two cuts)
+Exact toy-model TV 34416815403459252194137509434348/4011738156739001865601632500581707 <= failure probability 1888873401506672587415673578188831/2228743420410556592000906944767615
+ALL VERIFICATION CHECKS PASSED
+Ring N=5, pi*L=0, all-zero to 110...0 net probability current 3/320
+Cut edge 2, 59049 ordered clock pairs checked
+Cut edge 5, 59049 ordered clock pairs checked
+Unsafe lookahead fails involution on 1024 pairs and misses 1024 images
+Ordinary equality conditioning changes the buffer marginal, collision mass 36097/1036800
+Input timing classes and mark branches projected to 1152 word/status states
+All 41472 Q pairs invariant, counts by admissible cuts {(): 32768, (5,): 4096, (2,): 4096, (2, 5): 512}
+Joint TV 218913147776159591/6247624544198785440000 <= Q(failure) 1880096829646842581/1884020241263820800
+CMI(3,2,4) = 0.0000225618579475633 nats
+Exact log coefficients agree for 84 triples and 462 enlarged buffers
+INDEPENDENT CHECKS PASSED
